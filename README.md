@@ -39,4 +39,4 @@ squeeze              115           32%          -21 pts         -1.8%
 
 One line in `SIGNS`. Ask Claude Code: *"Add this sign: [describe it]. Run the test. Is it better than any normal day?"*
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
